@@ -11,10 +11,12 @@
 
 <p align="center">
   <samp>
-    <a href="https://runarks.com" target="_blank">runarks</a> .
-    <a href="https://runarks.com/features" target="_blank">features</a> .
-    <a href="https://runarks.com/pricing" target="_blank">pricing</a> .
-    <a href="https://runarks.com/docs" target="_blank">documentation</a> .
-    <a href="https://runarks.com/security" target="_blank">security</a> .
+    <a href="https://runarks.com/ar" target="_blank">runarks</a> .
+    <a href="https://runarks.com/ar/features" target="_blank">features</a> .
+    <a href="https://runarks.com/ar/compare" target="_blank">compare</a> .
+    <a href="https://runarks.com/ar/blog" target="_blank">blog</a> .
+    <a href="https://runarks.com/ar/partners" target="_blank">partners</a> .
+    <a href="https://runarks.com/ar/contact" target="_blank">contact</a> .
+    <a href="https://runarks.com/ar/demo" target="_blank">book a demo</a>
   </samp>
 </p>
