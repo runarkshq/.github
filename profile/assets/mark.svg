@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Runarks">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B5FFF"/>
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M15.75 14.75H25V49.25H15.75Z"/>
+    <path d="M30.25 44V30A15.25 15.25 0 0 1 45.5 14.75H53.25V24H45.5A6 6 0 0 0 39.5 30V37.5Z"/>
+  </g>
+</svg>
