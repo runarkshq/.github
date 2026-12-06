@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://runarks.com/favicon.svg" width="80" height="80" alt="Runarks" />
+  <img src="https://raw.githubusercontent.com/runarkshq/.github/main/profile/assets/mark.svg" width="96" height="96" alt="Runarks" />
 </p>
 
 <h1 align="center">Runarks</h1>
