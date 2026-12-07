@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>Governed access to production.</strong><br />
-  Run SQL against production behind a mandatory approval cycle — with zero direct database access.
+  Every query runs through approval, masking and an activity log, on your own servers.
 </p>
 
 <p align="center">
   <samp>
-    <a href="https://runarks.com" target="_blank">runarks</a> .
-    <a href="https://runarks.com/features" target="_blank">features</a> .
-    <a href="https://runarks.com/pricing" target="_blank">pricing</a> .
-    <a href="https://runarks.com/docs" target="_blank">documentation</a> .
-    <a href="https://runarks.com/security" target="_blank">security</a> .
+    <a href="https://runarks.com" target="_blank">website</a> ·
+    <a href="https://runarks.com/ar/features" target="_blank">features</a> ·
+    <a href="https://runarks.com/ar/compare" target="_blank">comparisons</a> ·
+    <a href="https://runarks.com/ar/changelog" target="_blank">changelog</a> ·
+    <a href="https://runarks.com/ar/demo" target="_blank">book a demo</a>
   </samp>
 </p>
